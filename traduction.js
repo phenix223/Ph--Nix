@@ -1,5 +1,5 @@
 /* Traductions francais -> anglais du site Phe-Nix (genere automatiquement) */
-var DICO = {
+var DICO = { "Près de 4 500": "Nearly 4,500", "Repas par mois": "Meals per month", "depuis le service au YMCA": "since the YMCA service began", "Personnes aidées vers la thérapie": "People helped toward therapy", "et le logement": "and housing", "Cueillette": "Pickup", "Pour un temps indéterminé, plus de livraison : cueillette à la maison mère, le jeudi, sur rendez-vous seulement.": "For an indefinite period, no more delivery: pickup at the main house on Thursdays, by appointment only.", "Non. Les denrées sont un don, elles ne se paient pas. Pour un temps indéterminé, plus de livraison : cueillette à la maison mère, le jeudi, sur rendez-vous seulement.": "No. The food is a donation; it is not paid for. For an indefinite period, no more delivery: pickup at the main house on Thursdays, by appointment only.",
  "Chaque sortie est annoncée et racontée sur notre groupe Facebook. C'est là que nous partageons les photos, les besoins du moment et les prochaines distributions.": "Every outing is announced and shared on our Facebook group. That's where we post the photos, the current needs and the upcoming distributions.",
  "semaine après semaine.": "week after week.",
  "Nos actions,": "Our work,",
